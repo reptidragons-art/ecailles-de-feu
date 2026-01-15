@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Écailles de Feu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #ff4500;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: #ff4500;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media(max-width: 600px){
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Écailles de Feu 🔥</h1>
+        <p>Adoption responsable de pogonas</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#pogonas">Nos pogonas</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="accueil">
+        <h2>Bienvenue chez Écailles de Feu</h2>
+        <p>Nous vous accompagnons pour adopter un pogona en toute sécurité et avec amour.</p>
+    </section>
+
+    <section id="pogonas">
+        <h2>Nos pogonas disponibles</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://via.placeholder.com/200x150" alt="Pogona 1">
+                <h3>Pogona Rouge</h3>
+                <p>Disponible à l'adoption</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200x150" alt="Pogona 2">
+                <h3>Pogona Noir</h3>
+                <p>Disponible à l'adoption</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200x150" alt="Pogona 3">
+                <h3>Pogona Albino</h3>
+                <p>Disponible à l'adoption</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <p>Pour plus d'informations sur nos pogonas, envoyez-nous un message sur <a href="mailto:contact@ecaillesdefeu.com">contact@ecaillesdefeu.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Écailles de Feu 🔥 | <a href="#contact">Nous contacter</a></p>
+    </footer>
+</body>
+  </html>
